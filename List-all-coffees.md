@@ -1,1 +1,1 @@
-https://cafe-ti-totvs.herokuapp.com/all
+Just GET https://cafe-ti-totvs.herokuapp.com/all
