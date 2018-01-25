@@ -1,1 +1,1 @@
-Just GET https://cafe-ti-totvs.herokuapp.com/add?name=Tatiana Samira&dayOfWeek=26/01/2018&whoBroughtName=Rodrigo Sombrio
+Just GET [this](https://cafe-ti-totvs.herokuapp.com/add?name=Tatiana Samira&dayOfWeek=26/01/2018&whoBroughtName=Rodrigo Sombrio)
