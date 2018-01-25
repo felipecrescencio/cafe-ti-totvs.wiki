@@ -1,0 +1,1 @@
+Just GET https://cafe-ti-totvs.herokuapp.com/delete?id=1
